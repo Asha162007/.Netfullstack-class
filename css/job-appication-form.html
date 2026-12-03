@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[placeholder|="Enter"]{ /*used to target element based on first word value and having '-' contains in attribute*/
+            background-color: burlywood;
+            border: 3px double maroon;
+            border-radius: 10px;
+            padding: 10px 20px;
+        }
+
+        input[placeholder~="Name"]{    /*used to target element based on value contains in attribute*/
+            background-color: red;
+        }
+        
+        input[placeholder^="Enter"]{    /*used to target element based on value contains in attribute*/
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <label for="">First name :</label>
+            <input type="text" placeholder="Enter-first-Name">
+            <br><br>
+
+            <label for="">Last name :</label>
+            <input type="text" placeholder="Enter last Name">
+            <br><br>
+
+            <label for="">Email</label>
+            <input type="email" placeholder="Enter Email">
+            <br><br>
+            <label for="">DOB:</label>
+            <input type="month">
+            <br><br>
+            <label for="">Phone No:</label>
+            <input type="tel" pattern="[6-9]{1}[0-9]{9}" placeholder="+91">
+            <br><br>
+            <label for="">Gender :</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> female
+            <input type="radio" name="gender"> Others
+            <br><br>
+            <label for="">Address</label>
+            <textarea rows="3" cols="30" placeholder="Enter Full address"></textarea>
+            <br><br>
+
+            <label for="">State :</label>
+            <select>
+                <option value="Null"> Choose State</option>
+                <option value=""> AP</option>
+                <option value=""> KA</option>
+                <option value=""> KL</option>
+                <option value=""> TL</option>
+                <option value=""> TN</option>
+            </select>
+            <br><br>
+            <label for="">Language :</label>
+            
+            <input type="range" value="90"> English
+            <input type="range" value="70"> Telugu
+            <input type="range" value="100"> Hindi
+            <input type="range"> Kannada
+            <br><br>
+
+            <label for="">Skills:</label>
+            <input type="checkbox"> API Integration and Testing 
+            <input type="checkbox"> JWT Authentication & O2Auth
+            <input type="checkbox">Schema designing and DB integration
+             
+
+            <br><br>
+
+
+            <label for="">Resume: </label>
+            <input type="file" accept=".json">
+            
+            <br><br>
+            <input type="submit">
+            <input type="reset">
+        </fieldset>
+    </form>
+</body>
+
+</html>

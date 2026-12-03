@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        /* simple selectors  */
+        #form-heading {
+            text-align: center;
+            color: rgb(35, 175, 177);
+            font-style: italic;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            /* color: red ; */
+        }
+
+        body {
+            flex-direction: column;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            width: 500px;
+            background-color: rgb(179, 108, 16);
+        }
+
+        label,
+        button {
+            font-style: italic;
+            font-weight: bold;
+            text-shadow: 4px 4px 4px rgb(133, 35, 35);
+        }
+
+        label {
+            margin-right: 20px;
+        }
+
+        input {
+            font-style: italic;
+            color: rgb(222, 230, 63);
+        }
+
+        button {
+            border-radius: 10px;
+            padding: 10px 30px;
+            border: none;
+        }
+
+        .submit-btn {
+            background-color: #00ff00;
+        }
+
+        .cancel-btn {
+            background-color: #ff0;
+        }
+
+
+
+
+
+        label::after {
+            content: "*";
+            color: red;
+        }
+
+        label:first-of-type:before {
+            content: "🙎🏻";
+        }
+
+        label:last-of-type:before {
+            content: "🔐";
+        }
+
+        h1::first-letter {
+            font-size: 70px;
+            color: red;
+
+        }
+
+        p::first-line {
+            color: maroon;
+            font-size: 25px;
+        }
+
+        li:first-of-type::marker {
+            content: "🙎🏻";
+        } 
+        li:nth-child(4)::marker{
+            content: "⭐";
+        }
+
+        li::marker{
+            content:"o.";
+            color: red; 
+        }
+
+        p::selection{
+            color: red;
+            background-color: chartreuse;
+        }
+        li::selection{
+            color: blue;
+            background-color: darkkhaki;
+        }
+
+        input::placeholder
+        {
+            color:rgb(36, 227, 112);
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <h1 id="form-heading">Sign-In</h1>
+            <label for="uname">Username:</label>
+            <input type="text" id="uname" placeholder="Enter Username">
+            <br> <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Enter Password">
+            <br> <br>
+            <button class="submit-btn">Submit </button>
+            <button class="cancel-btn">Cancel </button>
+        </fieldset>
+    </form>
+
+
+    <br><br>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JAVA</li>
+        <li>PYTHON</li>
+        <li>C#</li>
+    </ol>
+
+    <p>
+        Natural ecosystem also includes the interrelation between diverse organisms and their environment. Natural ecosystem obtains energy primarily from sun through photosynthesis. Through the process of photosynthesis plants obtain energy from sunlight and absorb carbon dioxide from atmosphere. Plants combine carbon dioxide and water to produce oxygen and carbohydrates. The energy obtained by plants is consumed by animals. Animals also play important role in nutrient cycle and flow of energy. They influence plants and other micro-organisms in the ecosystem. Thus the energy enters ecosystem through the process of photosynthesis and is transferred to the living organisms. Thus, natural ecosystem supports life on earth
+        Natural ecosystem also includes the interrelation between diverse organisms and their environment. Natural ecosystem obtains energy primarily from sun through photosynthesis. Through the process of photosynthesis plants obtain energy from sunlight and absorb carbon dioxide from atmosphere. Plants combine carbon dioxide and water to produce oxygen and carbohydrates. The energy obtained by plants is consumed by animals. Animals also play important role in nutrient cycle and flow of energy. They influence plants and other micro-organisms in the ecosystem. Thus the energy enters ecosystem through the process of photosynthesis and is transferred to the living organisms. Thus, natural ecosystem supports life on earth
+        Natural ecosystem also includes the interrelation between diverse organisms and their environment. Natural ecosystem obtains energy primarily from sun through photosynthesis. Through the process of photosynthesis plants obtain energy from sunlight and absorb carbon dioxide from atmosphere. Plants combine carbon dioxide and water to produce oxygen and carbohydrates. The energy obtained by plants is consumed by animals. Animals also play important role in nutrient cycle and flow of energy. They influence plants and other micro-organisms in the ecosystem. Thus the energy enters ecosystem through the process of photosynthesis and is transferred to the living organisms. Thus, natural ecosystem supports life on earth
+    </p>
+</body>
+
+</html>

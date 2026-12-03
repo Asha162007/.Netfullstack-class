@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* combinator selectors  */
+        p+h1 {
+            color: red;
+            text-decoration-line: underline;
+        }
+
+        ol~p {
+            color: green;
+            text-decoration-line: underline;
+        }
+
+        ul p{
+            color: magenta;
+            background-color: yellow;
+        }
+
+        ol>li{
+            color:moccasin;
+            background-color: brown;
+            font-weight: bold;
+            font-size: 20px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1> Ordered list</h1>
+    <ol>
+        <li> note items</li>
+        <li> CNS</li>
+        <li> DL</li>
+        <li> ML</li>
+    </ol>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ea nobis tempora quam. </p>
+    <h1>Unordered List</h1>
+    <ul>
+        <li>
+            <p>This is para present unordered list item</p>
+        </li>
+        <li> around </li>
+        <li> ice cream </li>
+        <li> chocolate</li>
+    </ul>
+    <h1>This is heading</h1>
+    <p>Nature is made of everything we see around us – trees, flowers, plants, animals, sky, mountains, forests and more. Human beings depend on nature to stay alive. Nature helps us breathe, gives us food, water, shelter, medicines, and clothes. We find many colors in nature which make the Earth beautiful.
+Animals, fish and insects also get their food and shelter from nature. Different trees grow up due to sunlight and water provided by nature. Humans should stop causing harm to the elements of nature for their needs.</p>
+</body>
+
+</html>
