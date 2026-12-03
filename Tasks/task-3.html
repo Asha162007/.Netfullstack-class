@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        form {
+            background-color: white;
+            width: 650px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        fieldset {
+            border: 2px solid royalblue;
+            margin-bottom: 15px;
+        }
+
+        legend {
+            color: darkblue;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            padding: 7px;
+            margin: 5px;
+        }
+
+        label {
+            color: darkblue;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+            background-color: green;
+        }
+
+        button[type="reset"] {
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>STUDENT REGISTRATION FORM</h1>
+    <hr>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label>Full Name:</label>
+            <input type="text" name="fullname"
+                placeholder="Enter Full Name" required>
+            <br><br>
+
+            <label>Username:</label>
+            <input type="text" name="username"
+                placeholder="Enter Username" required>
+            <br><br>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone"
+                placeholder="Enter Phone Number" required>
+            <br><br>
+
+            <label>Email Address:</label>
+            <input type="email" name="email"
+                placeholder="Enter Email" required>
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" name="password"
+                placeholder="Enter Password" required>
+            <br><br>
+
+            <label>Confirm Password:</label>
+            <input type="password" name="confirm_password"
+                placeholder="Confirm Password" required>
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" required>
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label>Address:</label>
+            <br>
+            <textarea name="address" rows="4" cols="40"
+                placeholder="Enter Your Address"></textarea>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Educational Details</legend>
+
+            <label>Select State:</label>
+            <select name="state" required>
+                <option value="" selected disabled>Select State</option>
+                <option>Andhra Pradesh</option>
+                <option>Telangana</option>
+                <option>Tamil Nadu</option>
+                <option>Karnataka</option>
+                <option>Kerala</option>
+            </select>
+            <br><br>
+
+            <label>Select Course:</label>
+            <select name="course" required>
+                <option value="" selected disabled>Select Course</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>B.Sc</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+            <br><br>
+
+            <label>Select Qualification:</label>
+            <select name="qualification" required>
+                <option value="" selected disabled>Select Qualification</option>
+                <option>10th</option>
+                <option>Intermediate</option>
+                <option>Diploma</option>
+                <option>Graduation</option>
+                <option>Post Graduation</option>
+            </select>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Technical Skills</legend>
+
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+            <input type="checkbox" name="skills" value="Java"> Java
+            <input type="checkbox" name="skills" value="Python"> Python
+            <input type="checkbox" name="skills" value="C#"> C#
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Other Information</legend>
+
+            <label>Upload Resume:</label>
+            <input type="file" name="resume">
+            <br><br>
+
+            <label>About Projects:</label>
+            <br>
+            <textarea name="about" rows="4" cols="40"
+                placeholder="Write about Projects"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" name="terms" value="yes" required>
+        I agree to the Terms and Conditions.
+
+        <br><br>
+
+        <center>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </center>
+
+    </form>
+
+</body>
+</html>
