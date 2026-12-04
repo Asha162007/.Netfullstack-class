@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Faster+One&display=swap');
+
+        body {
+            height: 70vh;
+            width: 100vw;
+
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/072/323/571/small/sprawling-redwood-forest-along-rugged-coastline-with-crashing-ocean-waves-cloudy-sky-photo.jpeg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        form fieldset {
+            box-shadow: 8px 8px 50px 10px aliceblue;
+            border: none;
+            margin-top: 10%;
+            margin-left: 30%;
+            padding: 40px;
+            width: 450px;
+            border-radius: 10px 50px;
+            backdrop-filter: blur(30px);
+            animation: scaling 2s ease;
+        }
+
+        @keyframes scaling {
+            0%{
+                transform: scale(0);
+            }
+            100%{
+                transform: scale(1.2);
+            }
+        }
+
+        h1 {
+            /* text-shadow: 2px 2px 20px black; */
+            font-family: "Faster One", system-ui;
+            text-align: center;
+            color: transparent;
+            background-image: linear-gradient(45deg, red, green, goldenrod);
+            -webkit-background-clip: text;
+            margin-bottom: 50px;
+        }
+
+        label {
+            margin-right: 20px;
+            text-shadow: 3px 3px 3px black;
+            font-weight: bold;
+            color: aliceblue;
+            font-size: 25px;
+            font-family: "Imperial Script", cursive;
+        }
+
+        label::after {
+            content: "*";
+            color: red;
+        }
+        label:hover{
+            cursor: pointer;
+            font-size: 30px;
+            /* transform: scale(2) !important;   */
+        }
+        input:focus{
+            box-shadow: 3px 3px 3px black;
+            border: none;
+            background-color: rgb(153, 146, 146);
+        }
+        input{
+            border-radius: 4px;
+            border: none;
+            padding: 8px 10px;
+        }
+        button:first-of-type{
+
+            margin-left: 120px;
+        }
+        button{
+            font-style: italic;
+            font-weight: bold;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-top: 20px;
+            padding: 10px 30px;
+        }
+        button:hover{
+            transform: skew(25deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <form action="">
+            <fieldset>
+                <h1>Login Form</h1>
+                <label for=""><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-person-fill" viewBox="0 0 16 16">
+                        <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                    </svg> Username :</label>
+                <input type="text" name="" placeholder="Enter Username" value="">
+                <br><br>
+                <label for=""><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-person-fill-lock" viewBox="0 0 16 16">
+                        <path
+                            d="M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-9 8c0 1 1 1 1 1h5v-1a2 2 0 0 1 .01-.2 4.49 4.49 0 0 1 1.534-3.693Q8.844 9.002 8 9c-5 0-6 3-6 4m7 0a1 1 0 0 1 1-1v-1a2 2 0 1 1 4 0v1a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1zm3-3a1 1 0 0 0-1 1v1h2v-1a1 1 0 0 0-1-1" />
+                    </svg> Password :</label>
+                <input type="password" placeholder="Enter Password" name="" value="">
+                <br><br>
+                <button type="submit">Sign -In</button>
+                <button type="reset">Cancel</button>
+
+            </fieldset>
+        </form>
+    </div>
+</body>
+
+</html>

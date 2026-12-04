@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        ol{
+            height: 250px;
+            border: 4px solid black;
+            display:flex;
+            flex-direction:row;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+            flex-wrap: wrap;
+            
+        }
+
+        li{
+            padding: 8px ;
+            text-align: center;
+            background-color: salmon;
+            margin: 20px;
+            flex: 1;
+        }
+        li:nth-child(2){
+            flex: 2;
+        }
+    </style>
+</head>
+<body>
+    <ol>
+        <li>Home</li>
+        <li>Register</li>
+        <li>Login</li>
+        <li>Contact</li>
+        <li>About</li>
+        <li>Help</li>
+    </ol>
+</body>
+
+</html>
